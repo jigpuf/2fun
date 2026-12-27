@@ -2383,6 +2383,424 @@ export default [
     url: "https://www.fs.usda.gov/r02/psicc/recreation/spanish-peaks-wilderness",
     slug: "Spanish Peaks",
   },
+  {
+    name: "Barton Springs Pool",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Austin",
+      street: "2201 William Barton Dr",
+    },
+    location: {
+      latitude: 30.2637,
+      longitude: -97.7714,
+    },
+    type: ["Swimming hole", "Natural Pool"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Anytime",
+      },
+      {
+        event: "Sunbathing",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.austintexas.gov/services/visit-barton-springs-pool",
+    slug: "Barton Springs Pool",
+  },
+  {
+    name: "Blue Hole Regional Park",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Wimberley",
+      street: "333 Blue Hole Lane",
+    },
+    location: {
+      latitude: 30.0026,
+      longitude: -98.0909,
+    },
+    type: ["Swimming hole", "Regional Park"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Rope swing",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Picnicking",
+        date: "Anytime",
+      },
+    ],
+    url: "https://wimberleyparksandrec.com/blue-hole-regional-park/",
+    slug: "Blue Hole Regional Park",
+  },
+  {
+    name: "Pedernales Falls State Park",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Johnson City",
+      street: "2585 Park Road 6026",
+    },
+    location: {
+      latitude: 30.3081,
+      longitude: -98.2576,
+    },
+    type: ["Swimming hole", "State Park"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Hiking",
+        date: "Anytime",
+      },
+      {
+        event: "Camping",
+        date: "Anytime",
+      },
+    ],
+    url: "https://tpwd.texas.gov/state-parks/pedernales-falls",
+    slug: "Pedernales Falls State Park",
+  },
+  {
+    name: "McKinney Falls State Park",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Austin",
+      street: "5808 McKinney Falls Parkway",
+    },
+    location: {
+      latitude: 30.1808,
+      longitude: -97.722,
+    },
+    type: ["Swimming hole", "State Park"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Hiking",
+        date: "Anytime",
+      },
+      {
+        event: "Picnicking",
+        date: "Anytime",
+      },
+    ],
+    url: "https://tpwd.texas.gov/state-parks/mckinney-falls",
+    slug: "McKinney Falls State Park",
+  },
+  {
+    name: "Deep Eddy Pool",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Austin",
+      street: "401 Deep Eddy Ave",
+    },
+    location: {
+      latitude: 30.2776,
+      longitude: -97.7729,
+    },
+    type: ["Swimming hole", "Historic Pool"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Lap swimming",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://www.austintexas.gov/parks/locations/deep-eddy-pool",
+    slug: "Deep Eddy Pool",
+  },
+  {
+    name: "San Marcos River Tubing",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "San Marcos",
+      street: "555 Cheatham Street",
+    },
+    location: {
+      latitude: 29.8785,
+      longitude: -97.9339,
+    },
+    type: ["River", "Tubing"],
+    activities: [
+      {
+        event: "Tubing",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Swimming",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://www.sanmarcostx.gov/facilities/facility/details/Rio-Vista-Park-41",
+    slug: "San Marcos River Tubing",
+  },
+  {
+    name: "Comal River Tubing",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "New Braunfels",
+      street: "100 Liebscher Dr",
+    },
+    location: {
+      latitude: 29.7082,
+      longitude: -98.1215,
+    },
+    type: ["River", "Tubing"],
+    activities: [
+      {
+        event: "Tubing",
+        date: "Depends on the Season",
+      },
+      {
+        event: "City Tube Chute",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://newbraunfels.gov/facilities/facility/details/City-Tube-Chute-105",
+    slug: "Comal River Tubing",
+  },
+  {
+    name: "Sewell Park",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "San Marcos",
+      street: "601 University Drive",
+    },
+    location: {
+      latitude: 29.888,
+      longitude: -97.934,
+    },
+    type: ["Swimming hole", "Park"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Anytime",
+      },
+      {
+        event: "Picnicking",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.txst.edu/about/history-traditions/sewell-park.html",
+    slug: "Sewell Park",
+  },
+  {
+    name: "Big Bend National Park Hot Spring",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Big Bend National Park",
+      street: "",
+    },
+    location: {
+      latitude: 29.1775,
+      longitude: -102.9986,
+    },
+    type: ["Hot Springs", "National Park"],
+    activities: [
+      {
+        event: "Soaking in the Hot Springs",
+        date: "Anytime",
+      },
+      {
+        event: "Hiking",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.nps.gov/bibe/learn/historyculture/hotsprings.htm",
+    slug: "Big Bend National Park Hot Spring",
+  },
+  {
+    name: "Garner State Park",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Concan",
+      street: "234 RR 1050",
+    },
+    location: {
+      latitude: 29.5989,
+      longitude: -99.744,
+    },
+    type: ["Swimming hole", "State Park"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Tubing",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Summer Dance",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://tpwd.texas.gov/state-parks/garner",
+    slug: "Garner State Park",
+  },
+  {
+    name: "Inks Lake State Park",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Burnet",
+      street: "3480 Park Road 4 West",
+    },
+    location: {
+      latitude: 30.7404,
+      longitude: -98.3654,
+    },
+    type: ["Swimming hole", "State Park"],
+    activities: [
+      {
+        event: "Swimming at Devil's Waterhole",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Hiking",
+        date: "Anytime",
+      },
+      {
+        event: "Camping",
+        date: "Anytime",
+      },
+    ],
+    url: "https://tpwd.texas.gov/state-parks/inks-lake",
+    slug: "Inks Lake State Park",
+  },
+  {
+    name: "Krause Springs",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Spicewood",
+      street: "424 County Road 404",
+    },
+    location: {
+      latitude: 30.4802,
+      longitude: -98.1452,
+    },
+    type: ["Swimming hole", "Natural Pool"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Rope swing",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Camping",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://www.krausesprings.net/",
+    slug: "Krause Springs",
+  },
+  {
+    name: "Blanco State Park",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Blanco",
+      street: "101 Park Road 23",
+    },
+    location: {
+      latitude: 30.0931,
+      longitude: -98.4238,
+    },
+    type: ["Swimming hole", "State Park"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Picnicking",
+        date: "Anytime",
+      },
+      {
+        event: "Camping",
+        date: "Anytime",
+      },
+    ],
+    url: "https://tpwd.texas.gov/state-parks/blanco",
+    slug: "Blanco State Park",
+  },
+  {
+    name: "Hippie Hollow",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Austin",
+      street: "7000 Comanche Trail",
+    },
+    location: {
+      latitude: 30.4144,
+      longitude: -97.8864,
+    },
+    type: ["Swimming hole", "Park"],
+    activities: [
+      {
+        event: "Swimming",
+        date: "Anytime",
+      },
+      {
+        event: "Hiking",
+        date: "Anytime",
+      },
+    ],
+    url: "https://parks.traviscountytx.gov/parks/hippie-hollow/",
+    slug: "Hippie Hollow",
+  },
+  {
+    name: "Blue Lagoon Texas",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Huntsville",
+      street: "649 Pinedale Road",
+    },
+    location: {
+      latitude: 30.8136,
+      longitude: -95.6081,
+    },
+    type: ["Swimming hole", "Scuba Diving"],
+    activities: [
+      {
+        event: "Scuba diving",
+        date: "Depends on Availability",
+      },
+      {
+        event: "Swimming",
+        date: "Depends on Availability",
+      },
+    ],
+    url: "https://www.bluelagoonscuba.net/",
+    slug: "Blue Lagoon Texas",
+  },
 ];
 
 /*
