@@ -2801,6 +2801,778 @@ export default [
     url: "https://www.bluelagoonscuba.net/",
     slug: "Blue Lagoon Texas",
   },
+  {
+    name: "Reykjavík",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Reykjavík",
+      street: "",
+    },
+    location: {
+      latitude: 64.146,
+      longitude: -21.9422,
+    },
+    type: ["City", "Cultural"],
+    activities: [
+      {
+        event: "Visit Hallgrímskirkja and Harpa",
+        date: "Anytime",
+      },
+      {
+        event: "Walk Laugavegur",
+        date: "Anytime",
+      },
+      {
+        event: "Public swimming pools",
+        date: "Anytime",
+      },
+    ],
+    url: "https://visitreykjavik.is/",
+    slug: "Reykjavik-Iceland",
+  },
+  {
+    name: "Fjaðrárgljúfur Canyon",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Kirkjubæjarklaustur",
+      street: "",
+    },
+    location: {
+      latitude: 63.7711,
+      longitude: -18.1721,
+    },
+    type: ["Canyon", "Natural"],
+    activities: [
+      {
+        event: "Walk the canyon rim",
+        date: "Anytime",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.south.is/en/place/fjadrargljufur-canyon",
+    slug: "Fjaðrárgljúfur-Iceland",
+  },
+  {
+    name: "Þingvellir National Park",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Þingvellir",
+      street: "",
+    },
+    location: {
+      latitude: 64.256,
+      longitude: -21.1299,
+    },
+    type: ["National Park", "Historical Landmark"],
+    activities: [
+      {
+        event: "Walk Almannagjá rift",
+        date: "Anytime",
+      },
+      {
+        event: "Snorkel or dive Silfra",
+        date: "Depends on Availability",
+      },
+      {
+        event: "Sightseeing",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.thingvellir.is/en/",
+    slug: "Þingvellir-Iceland",
+  },
+  {
+    name: "Gullfoss",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Bláskógabyggð",
+      street: "",
+    },
+    location: {
+      latitude: 64.3266,
+      longitude: -20.1217,
+    },
+    type: ["Waterfall", "Natural Landmark"],
+    activities: [
+      {
+        event: "View the waterfall",
+        date: "Anytime",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://gullfoss.is/",
+    slug: "Gullfoss-Iceland",
+  },
+  {
+    name: "Seljalandsfoss",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Hvolsvöllur",
+      street: "",
+    },
+    location: {
+      latitude: 63.6152,
+      longitude: -19.9883,
+    },
+    type: ["Waterfall", "Natural Landmark"],
+    activities: [
+      {
+        event: "Walk behind the waterfall",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Visit nearby Gljúfrabúi",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.south.is/en/place/seljalandsfoss-waterfall",
+    slug: "Seljalandsfoss-Iceland",
+  },
+  {
+    name: "Snæfellsjökull National Park",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Hellissandur",
+      street: "",
+    },
+    location: {
+      latitude: 64.7458,
+      longitude: -23.7344,
+    },
+    type: ["National Park", "Natural"],
+    activities: [
+      {
+        event: "Visit Djúpalónssandur and Arnarstapi",
+        date: "Anytime",
+      },
+      {
+        event: "Climb Saxhóll crater",
+        date: "Anytime",
+      },
+      {
+        event: "Hiking",
+        date: "Anytime",
+      },
+    ],
+    url: "https://snaefellsjokull.is/",
+    slug: "Snæfellsjökull-Iceland",
+  },
+  {
+    name: "Skógafoss",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Skógar",
+      street: "",
+    },
+    location: {
+      latitude: 63.5318,
+      longitude: -19.512,
+    },
+    type: ["Waterfall", "Natural Landmark"],
+    activities: [
+      {
+        event: "Walk to the base of the falls",
+        date: "Anytime",
+      },
+      {
+        event: "Climb the stairs to the top",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.south.is/en/place/skogafoss-waterfall",
+    slug: "Skógafoss-Iceland",
+  },
+  {
+    name: "Reynisfjara & Reynisdrangar",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Vík",
+      street: "",
+    },
+    location: {
+      latitude: 63.4029,
+      longitude: -19.0435,
+    },
+    type: ["Black Sand Beach", "Natural Landmark"],
+    activities: [
+      {
+        event: "Walk the black sand beach",
+        date: "Anytime",
+      },
+      {
+        event: "See Reynisdrangar sea stacks",
+        date: "Anytime",
+      },
+      {
+        event: "Puffin watching",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://www.south.is/en/place/reynisfjara-reynisfjall-og-reynisdrangar",
+    slug: "Reynisfjara-Iceland",
+  },
+  {
+    name: "Jökulsárlón Glacier Lagoon",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Höfn",
+      street: "",
+    },
+    location: {
+      latitude: 64.0783,
+      longitude: -16.2274,
+    },
+    type: ["Glacier Lagoon", "Natural Landmark"],
+    activities: [
+      {
+        event: "Boat tour",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Watch icebergs and seals",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.vatnajokulsthjodgardur.is/en/areas/jokulsarlon",
+    slug: "Jökulsárlón-Iceland",
+  },
+  {
+    name: "Skaftafell / Vatnajökull National Park",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Skaftafell",
+      street: "",
+    },
+    location: {
+      latitude: 64.0167,
+      longitude: -16.9663,
+    },
+    type: ["National Park", "Natural"],
+    activities: [
+      {
+        event: "Hiking",
+        date: "Anytime",
+      },
+      {
+        event: "Glacier tours",
+        date: "Depends on Availability",
+      },
+      {
+        event: "Ice caves",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Camping",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell",
+    slug: "Skaftafell-Iceland",
+  },
+  {
+    name: "Svartifoss",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Skaftafell",
+      street: "",
+    },
+    location: {
+      latitude: 64.0277,
+      longitude: -16.9753,
+    },
+    type: ["Waterfall", "Natural Landmark"],
+    activities: [
+      {
+        event: "Hike from Skaftafell",
+        date: "Anytime",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.vatnajokulsthjodgardur.is/en/areas/skaftafell",
+    slug: "Svartifoss-Iceland",
+  },
+  {
+    name: "Kirkjufell & Kirkjufellsfoss",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Grundarfjörður",
+      street: "",
+    },
+    location: {
+      latitude: 64.9262,
+      longitude: -23.3124,
+    },
+    type: ["Mountain", "Waterfall"],
+    activities: [
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+      {
+        event: "Sightseeing",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.west.is/en/place/kirkjufell-mountain",
+    slug: "Kirkjufell-Iceland",
+  },
+  {
+    name: "Landmannalaugar",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Landmannalaugar",
+      street: "",
+    },
+    location: {
+      latitude: 63.9905,
+      longitude: -19.0605,
+    },
+    type: ["Highlands", "Hot Spring"],
+    activities: [
+      {
+        event: "Hiking",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Soak in natural hot springs",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Laugavegur trail",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://www.south.is/en/place/landmannalaugar-nature-reserve",
+    slug: "Landmannalaugar-Iceland",
+  },
+  {
+    name: "Dettifoss",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Norðurþing",
+      street: "",
+    },
+    location: {
+      latitude: 65.8144,
+      longitude: -16.3845,
+    },
+    type: ["Waterfall", "Natural Landmark"],
+    activities: [
+      {
+        event: "View the waterfall",
+        date: "Anytime",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.northiceland.is/en/place/dettifoss-waterfall",
+    slug: "Dettifoss-Iceland",
+  },
+  {
+    name: "Lake Mývatn",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Reykjahlíð",
+      street: "",
+    },
+    location: {
+      latitude: 65.6033,
+      longitude: -17.0133,
+    },
+    type: ["Lake", "Natural"],
+    activities: [
+      {
+        event: "Visit Dimmuborgir, Hverir, and Hverfjall",
+        date: "Anytime",
+      },
+      {
+        event: "Mývatn Nature Baths",
+        date: "Anytime",
+      },
+      {
+        event: "Sightseeing",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.visitmyvatn.is/",
+    slug: "Myvatn-Iceland",
+  },
+  {
+    name: "Húsavík",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Húsavík",
+      street: "",
+    },
+    location: {
+      latitude: 66.0433,
+      longitude: -17.341,
+    },
+    type: ["Town", "Wildlife"],
+    activities: [
+      {
+        event: "Whale watching",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Visit the Whale Museum",
+        date: "Anytime",
+      },
+      {
+        event: "GeoSea baths",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.visithusavik.is/",
+    slug: "Husavik-Iceland",
+  },
+  {
+    name: "Dynjandi (Fjallfoss)",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Arnarfjörður",
+      street: "",
+    },
+    location: {
+      latitude: 65.7325,
+      longitude: -23.1986,
+    },
+    type: ["Waterfall", "Natural Landmark"],
+    activities: [
+      {
+        event: "Hike to the waterfall",
+        date: "Anytime",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.westfjords.is/en/place/dynjandi",
+    slug: "Dynjandi-Iceland",
+  },
+  {
+    name: "Stuðlagil Canyon",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Jökuldalur",
+      street: "",
+    },
+    location: {
+      latitude: 65.1623,
+      longitude: -15.3081,
+    },
+    type: ["Canyon", "Natural"],
+    activities: [
+      {
+        event: "Hike to the basalt columns",
+        date: "Anytime",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.east.is/en/place/studlagil-canyon",
+    slug: "Stuðlagil-Iceland",
+  },
+  {
+    name: "Glymur",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Hvalfjörður",
+      street: "",
+    },
+    location: {
+      latitude: 64.3908,
+      longitude: -21.2515,
+    },
+    type: ["Waterfall", "Hiking"],
+    activities: [
+      {
+        event: "Hike to the waterfall",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.west.is/en/place/glymur",
+    slug: "Glymur-Iceland",
+  },
+  {
+    name: "Vestrahorn & Stokksnes",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Höfn",
+      street: "",
+    },
+    location: {
+      latitude: 64.2761,
+      longitude: -14.9498,
+    },
+    type: ["Mountain", "Black Sand Beach"],
+    activities: [
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+      {
+        event: "Walk the black sand dunes",
+        date: "Anytime",
+      },
+      {
+        event: "Visit the Viking village",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.vestrahorn.is/",
+    slug: "Vestrahorn-Iceland",
+  },
+  {
+    name: "Aldeyjarfoss",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Bárðardalur",
+      street: "",
+    },
+    location: {
+      latitude: 65.3664,
+      longitude: -17.337,
+    },
+    type: ["Waterfall", "Natural Landmark"],
+    activities: [
+      {
+        event: "View the waterfall and basalt columns",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.northiceland.is/en/place/aldeyjarfoss",
+    slug: "Aldeyjarfoss-Iceland",
+  },
+  {
+    name: "Kerlingarfjöll",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Kerlingarfjöll",
+      street: "",
+    },
+    location: {
+      latitude: 64.6276,
+      longitude: -19.2955,
+    },
+    type: ["Highlands", "Geothermal"],
+    activities: [
+      {
+        event: "Hike Hveradalir",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Sightseeing",
+        date: "Depends on the Season",
+      },
+    ],
+    url: "https://www.visiticeland.com/things-to-do/highland-base-kerlingarfjoll/",
+    slug: "Kerlingarfjöll-Iceland",
+  },
+  {
+    name: "Háifoss & Granni",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Þjórsárdalur",
+      street: "",
+    },
+    location: {
+      latitude: 64.2075,
+      longitude: -19.6794,
+    },
+    type: ["Waterfall", "Canyon"],
+    activities: [
+      {
+        event: "View the twin waterfalls",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.south.is/en/place/haifoss-waterfall",
+    slug: "Haifoss-Iceland",
+  },
+  {
+    name: "Brúárfoss",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Laugarvatn",
+      street: "",
+    },
+    location: {
+      latitude: 64.2642,
+      longitude: -20.5159,
+    },
+    type: ["Waterfall", "Natural Landmark"],
+    activities: [
+      {
+        event: "Walk to the waterfall",
+        date: "Anytime",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.south.is/en/place/bruara",
+    slug: "Brúárfoss-Iceland",
+  },
+  {
+    name: "Múlagljúfur Canyon",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Öræfi",
+      street: "",
+    },
+    location: {
+      latitude: 63.9892,
+      longitude: -16.4694,
+    },
+    type: ["Canyon", "Hiking"],
+    activities: [
+      {
+        event: "Hike to Múlafoss and Hangandifoss",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://mulagljufurcanyon.is/",
+    slug: "Múlagljúfur-Iceland",
+  },
+  {
+    name: "Látrabjarg Bird Cliffs",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Patreksfjörður",
+      street: "",
+    },
+    location: {
+      latitude: 65.4907,
+      longitude: -24.4928,
+    },
+    type: ["Bird Cliffs", "Wildlife"],
+    activities: [
+      {
+        event: "Puffin and seabird watching",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Sightseeing",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.westfjords.is/en/place/latrabjarg",
+    slug: "Látrabjarg-Iceland",
+  },
+  {
+    name: "Kolugljúfur Canyon",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Hvammstangi",
+      street: "",
+    },
+    location: {
+      latitude: 65.3328,
+      longitude: -20.5701,
+    },
+    type: ["Canyon", "Waterfall"],
+    activities: [
+      {
+        event: "Walk to the viewpoints",
+        date: "Anytime",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.northiceland.is/en/place/kolugjufur",
+    slug: "Kolugljúfur-Iceland",
+  },
+  {
+    name: "Rauðisandur",
+    address: {
+      country: "Iceland",
+      state: "",
+      city: "Patreksfjörður",
+      street: "",
+    },
+    location: {
+      latitude: 65.4744,
+      longitude: -23.9601,
+    },
+    type: ["Red Sand Beach", "Natural"],
+    activities: [
+      {
+        event: "Walk the beach",
+        date: "Anytime",
+      },
+      {
+        event: "Seal watching",
+        date: "Depends on the Season",
+      },
+      {
+        event: "Photography",
+        date: "Anytime",
+      },
+    ],
+    url: "https://www.westfjords.is/en/place/raudasandur",
+    slug: "Rauðisandur-Iceland",
+  },
 ];
 
 /*
