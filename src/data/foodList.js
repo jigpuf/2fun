@@ -733,4 +733,25 @@ export default [
     nasty: ["Cod"],
     slug: "La Fonda-Sant Fruitós de Bages",
   },
+  {
+    restaurant: "Zum Edelweiss",
+    url: "https://zumedelweiss254.com/",
+    address: {
+      country: "United States",
+      state: "Texas",
+      city: "Harker Heights",
+      street: "708 Edwards Dr",
+      postalCode: "76548",
+    },
+    location: { latitude: 31.083, longitude: -97.6476 },
+    type: ["German"],
+    favorites: [
+      "Jägerschnitzel",
+      "Spaetzle",
+      "Mandarin Cream Cake",
+      "Black Forest Cake",
+    ],
+    nasty: [""],
+    slug: "Zum Edelweiss-Harker Heights",
+  },
 ];
