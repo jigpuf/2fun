@@ -88,7 +88,7 @@ export default [
       "Chicken Tikka Masala",
       "Samosas",
     ],
-    nasty: [""],
+    nasty: ["Chicken Lollipop"],
     slug: "roopaskitchen",
   },
 
